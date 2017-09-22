@@ -1,6 +1,11 @@
 Welcome to the otrak wiki!
+== 內容一樣  
+
+=== 型態一樣
 
 課程連結:https://github.com/cccnqu/otrak  
+
+TDD BDD
 
 github : https://git-scm.com/book/zh-tw/v1  
 
@@ -22,4 +27,14 @@ git config --global user.email you@example.com
 
 
 mocha https://mochajs.org/  
-describe
+describe  
+
+git flow https://ihower.tw/blog/archives/5140
+
+master 主幹 穩定版
+
+下一次開發 - 分支branch develop - feature branch   
+
+feature - develop - release - master
+
+chai http://chaijs.com/
