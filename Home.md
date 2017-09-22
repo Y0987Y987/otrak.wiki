@@ -38,4 +38,5 @@ master 主幹 穩定版
 
 feature - develop - release - master
 
-chai http://chaijs.com/
+chai http://chaijs.com/  
+gitignore
