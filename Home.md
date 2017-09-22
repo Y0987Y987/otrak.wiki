@@ -1,6 +1,7 @@
 Welcome to the otrak wiki!
 
 課程連結:https://github.com/cccnqu/otrak
+github : https://git-scm.com/book/zh-tw/v1
 
 git clone https://asdgasrgaeg
 git add -A
