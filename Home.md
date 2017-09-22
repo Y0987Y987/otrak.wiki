@@ -14,6 +14,9 @@ git commit - m "finish manager-example"
 git push origin master  
 
 
-git config --global user.name "Your Name"
-git config --global user.email you@example.com
+git config --global user.name "Your Name"  
 
+git config --global user.email you@example.com  
+
+
+mocha https://mochajs.org/
