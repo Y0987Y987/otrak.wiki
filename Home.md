@@ -1,7 +1,8 @@
-Welcome to the otrak wiki!
+Welcome to the otrak wiki!  
+
 == 內容一樣  
 
-=== 型態一樣
+=== .型態一樣
 
 課程連結:https://github.com/cccnqu/otrak  
 
