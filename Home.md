@@ -40,3 +40,10 @@ feature - develop - release - master
 
 chai http://chaijs.com/  
 gitignore
+
+UML Scrum Kanban
+
+scrum    
+自然語言  循序圖  物件方法屬性 backlogusecase 
+
+kanban
